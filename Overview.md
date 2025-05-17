@@ -92,8 +92,8 @@ INVOICES/
 For questions, feedback, or custom automation solutions related to accounting, document processing, or AI-powered workflows:
 
 **Antonio Blago**
-* 📩 [[info@antonioblago.de](mailto:kontakt@antonioblago.de)](mailto:kontakt@antonioblago.de)
-* 🌐 [[www.antonioblago.de](https://antonioblago.de/)](https://antonioblago.de)
+* 📩 [info@antonioblago.de](mailto:kontakt@antonioblago.de)
+* 🌐 [www.antonioblago.de](https://antonioblago.de/)
 * 🔧 Specialized in Data Automation, Python Workflows & SEO Intelligence
 
 # 
